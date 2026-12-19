@@ -1,11 +1,5 @@
 # Leandro Seixas Rocha, PhD
 
-<br>
-
-<h3 align="center"><strong>Physics + Machine Learning + Software Development</strong></h3>
-
-<br>
-
 
 ## Projects 
 The projects I have created and am developing are separated into the following categories:
